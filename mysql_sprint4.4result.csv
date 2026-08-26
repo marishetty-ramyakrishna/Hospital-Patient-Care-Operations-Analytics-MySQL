@@ -1,0 +1,51 @@
+room_id,room_type,equipment_type,treatment_count,average_treatment_duration,average_waiting_time
+R006,Consultation,X-Ray,88,40.36,16.99
+R007,"Minor Surgery",Endoscopy,86,38.62,16.20
+R005,Diagnostic,Monitoring,84,39.50,17.64
+R038,Consultation,ECG,83,42.59,16.06
+R032,Diagnostic,Ultrasound,82,35.10,14.57
+R045,Consultation,X-Ray,81,40.84,14.06
+R009,"Minor Surgery",Standard,81,37.48,17.15
+R043,"Minor Surgery",Standard,79,40.35,17.18
+R037,Observation,Endoscopy,78,37.94,16.03
+R022,"Minor Surgery",Ultrasound,78,38.35,15.47
+R046,Observation,ECG,76,35.47,15.21
+R010,"Minor Surgery",Standard,75,37.29,17.24
+R041,"Minor Surgery",Ultrasound,75,35.68,13.60
+R047,Diagnostic,Monitoring,75,34.64,15.17
+R029,Observation,X-Ray,74,34.82,15.88
+R031,Consultation,X-Ray,73,44.60,15.62
+R049,Procedure,ECG,73,43.97,16.71
+R014,Observation,Monitoring,72,38.24,15.25
+R021,Consultation,Endoscopy,72,38.18,17.85
+R024,Observation,Standard,72,37.60,16.00
+R011,Consultation,Endoscopy,71,41.83,14.92
+R042,Observation,Endoscopy,71,36.32,16.04
+R027,Diagnostic,X-Ray,71,40.97,18.13
+R001,Consultation,Monitoring,70,35.77,16.67
+R030,Observation,Ultrasound,70,38.30,13.91
+R003,Observation,Standard,69,36.94,16.68
+R008,Procedure,Endoscopy,69,42.65,15.25
+R050,Observation,Ultrasound,68,38.00,13.28
+R025,Observation,Endoscopy,68,34.97,14.96
+R012,Consultation,ECG,67,36.39,12.97
+R028,Diagnostic,Endoscopy,67,36.24,13.42
+R044,Consultation,Ultrasound,67,40.07,16.45
+R034,Diagnostic,X-Ray,66,40.64,15.38
+R039,Procedure,Ultrasound,66,42.76,15.44
+R040,Observation,X-Ray,66,39.26,15.71
+R013,Consultation,Endoscopy,65,40.37,15.92
+R020,"Minor Surgery",ECG,65,31.71,14.38
+R048,"Minor Surgery",Standard,65,44.63,16.71
+R026,Procedure,Monitoring,64,37.14,14.78
+R017,Procedure,Ultrasound,63,39.44,14.14
+R033,Procedure,Standard,63,44.73,13.41
+R036,Observation,Ultrasound,63,40.27,17.57
+R016,Diagnostic,Ultrasound,63,36.13,16.14
+R002,Consultation,X-Ray,62,34.45,14.85
+R023,Procedure,ECG,62,40.00,18.15
+R015,"Minor Surgery",Endoscopy,61,41.92,16.10
+R035,Consultation,Endoscopy,57,31.63,15.30
+R004,Diagnostic,Endoscopy,57,36.89,13.89
+R018,Observation,Ultrasound,55,39.02,15.29
+R019,Diagnostic,ECG,52,45.21,12.65

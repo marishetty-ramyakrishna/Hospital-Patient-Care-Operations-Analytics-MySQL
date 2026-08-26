@@ -1,0 +1,16 @@
+priority,status,treatment_count,average_waiting_time
+High,"In Progress",24,18.63
+High,Completed,485,15.65
+High,Cancelled,56,15.25
+High,Rescheduled,70,14.76
+High,No-Show,51,13.55
+Routine,No-Show,178,15.92
+Routine,Cancelled,204,15.91
+Routine,Completed,1772,15.75
+Routine,"In Progress",100,14.79
+Routine,Rescheduled,268,14.59
+Urgent,Completed,207,16.99
+Urgent,Rescheduled,28,14.61
+Urgent,"In Progress",12,14.33
+Urgent,No-Show,22,13.27
+Urgent,Cancelled,23,11.87
